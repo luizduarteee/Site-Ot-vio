@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Catalogo Nova Baterias</title>
+</head>
+
+<body>
+    <header class="hero">
+    <div class="hero-content">
+
+        <img src="Baterias/6bfde836-598f-44e6-906a-a0bd356b0b81.jpg" alt="Nova Baterias" class="hero-logo">
+
+        <div class="hero-center">
+            <h1>As Melhores <span class="highlight">Baterias</span><br>Você Encontra Aqui</h1>
+            <p>Descubra nossa linha exclusiva das marcas de baterias <br> mais confiáveis do mercado.
+               Desempenho, durabilidade <br> e qualidade para você seguir em frente sem preocupações.</p>
+        </div>
+
+        <img src="Baterias/7d2a77d3-d85f-49dc-a6f5-64a383022887.jpg" alt="Nova Baterias" class="hero-logo">
+
+    </div>
+</header>
+    <section class="highlights">
+        <div class="highlight"> <span class="icon">⭐</span>
+            <h3>5/5</h3>
+            <p>Avaliação dos Clientes</p>
+        </div>
+        <div class="highlight"> <span class="icon">👥</span>
+            <h3>10K+</h3>
+            <p>Clientes Satisfeitos</p>
+        </div>
+    </section>
+    <main>
+        <section class="catalog">
+            <div class="card" data-id="1" data-price="120.00" data-sizes="" onclick="openModal(1)">
+                <img src="Baterias/unnamed (1).jpg" alt="Modelo 1">
+                <h3>Bateria Moura</h3><span class="price">R$ 120,00</span>
+            </div>
+            <div class="card" data-id="2" data-price="120.00" data-sizes="" onclick="openModal(2)">
+                <img src="Baterias/unnamed.jpg" alt="Modelo 2">
+                <h3>Bateria Kondor</h3><span class="price">R$ 120,00</span>
+            </div>
+            <div class="card" data-id="3" data-price="130.00" data-sizes="3 onclick="openModal(3)">
+                <img src="Baterias/unnamed (1).jpg" alt="Modelo 3">
+                <h3>Bateria Baterax</h3><span class="price">R$ 130,00</span>
+            </div>
+            <div class="card" data-id="4" data-price="120.00" data-sizes="" onclick="openModal(4)">
+                <img src="Baterias/unnamed.jpg" alt="Modelo 4">
+                <h3>Bateria Fire</h3><span class="price">R$ 120,00</span>
+            </div>
+            <div class="card" data-id="5" data-price="150.00" data-sizes="" onclick="openModal(5)">
+                <img src="Baterias/unnamed.jpg" alt="Modelo 5">
+                <h3>Bateria Cral</h3><span class="price">R$ 150,00</span>
+            </div>
+            <div class="card" data-id="6" data-price="150.00" data-sizes="" onclick="openModal(6)">
+                <img src="Baterias/unnamed (1).jpg" alt="Modelo 6">
+                <h3>Bateria Etron</h3><span class="price">R$ 150,00</span>
+            </div>
+            <div class="card" data-id="7" data-price="120.00" data-sizes="" onclick="openModal(7)">
+                <img src="Baterias/unnamed.jpg" alt="Modelo 7">
+                <h3>Bateria Delcar</h3><span class="price">R$ 120,00</span>
+            </div>
+            <div class="card" data-id="8" data-price="120.00" data-sizes="" onclick="openModal(8)">
+                <img src="Baterias/unnamed (1).jpg" alt="Modelo 8">
+                <h3>Bateria Eletran</h3><span class="price">R$ 120,00</span>
+            </div>
+            <div class="card" data-id="9" data-price="150.00" data-sizes="" onclick="openModal(9)">
+                <img src="Baterias/unnamed.jpg" alt="Modelo 9">
+                <h3>ADIDAS CAMPUS</h3><span class="price">R$ 150,00</span>
+            </div>
+            <div class="card" data-id="10" data-price="120.00" data-sizes="" onclick="openModal(10)">
+                <img src="Baterias/unnamed (1).jpg" alt="Modelo 10">
+                <h3>Bateria E-Tron</h3><span class="price">R$ 120,00</span>
+            </div>
+            <div class="card" data-id="11" data-price="150.00" data-sizes=" onclick="openModal(11)">
+                <img src="Baterias/unnamed.jpg" alt="Modelo 11">
+                <h3>Bateria Heliar</h3><span class="price">R$ 150,00</span>
+            </div>
+        </section>
+    </main>
+    <section class="contact-banner">
+        <h2>Pronto Para Encontrar Sua Bateria Ideal?</h2>
+        <p>Entre em contato conosco e receba atendimento personalizado</p> <a id="bannerWa" href="https://wa.me/+553185359252?text=Ol%C3%A1%2C+gostaria+
+            de+mais+informa%C3%A7%C3%B5es+sobre+os+tenis+da+GrifeSport+BH." target="_blank" rel="noopener"
+            class="btn-contact">Fale Conosco →</a>
+    </section>
+    <div id="productModal" class="modal" aria-hidden="true">
+        <div class="modal-content"> <span class="close" onclick="closeModal()" title="Fechar">&times;</span> <img
+                id="modalImg" src="" alt="Produto" />
+            <h2 id="modalTitle"></h2>
+            <p><strong>Preço:</strong> <span id="modalPrice"></span></p>
+            <p><strong></strong> <span id="modalSizes"></span></p>
+            <a id="modalWhatsApp" href="#" target="_blank" rel="noopener" class="btn-contact modal-btn">Quero esse
+                produto no WhatsApp</a>
+        </div>
+    </div> <a id="floatingWa" class="whatsapp-float"
+       href="https://wa.me/553185359252?text=Olá! Vim pelo site da Nova Baterias e gostaria de saber mais sobre as opções de baterias disponíveis."
+       target="_blank">
+       <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+    </a>
+    <script src="script.js"></script>
+    <footer>
+        <p>© 2025 - Nova Baterias | Todos os direitos reservados</p>
+    </footer>
+</body>
+
+</html>
